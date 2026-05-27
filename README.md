@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mental Health Sentiment Detector
 
 A real-time mental health sentiment analysis web application powered by a fine-tuned **RoBERTa + BiLSTM** model. It classifies social media text into five mental health categories with confidence scores.
@@ -164,3 +165,6 @@ Evaluated on 1,000 real-world statements:
 ## Disclaimer
 
 This tool is for **research and educational purposes only**. It is not a substitute for professional mental health diagnosis or treatment. If you or someone you know is in crisis, please contact a mental health professional or crisis helpline immediately.
+=======
+# mental-health-detection-app
+>>>>>>> 7eaf2f50fb4e9e828a2d75ecfb7152c5c9bde44c
